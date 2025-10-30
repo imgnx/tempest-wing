@@ -1,0 +1,28 @@
+flf2a$ 6 5 20 0 12 0
+Tempest Wing (minimal wing glyphs)
+Author : Spoon (Donald Wayne Moore Jr.)
+Date   : 2025-10-31
+Version: 0.1
+-------------------------------------------------
+FIGlet font for wrapping banners with wings.
+< = Left wing, > = Right wing
+-------------------------------------------------
+
+< 
+$@
+     __
+  __/ /__
+ /_  __/
+/ /_/   
+$@
+
+>
+$@
+__      
+\ \__   
+ / /    
+/__/\__ 
+    \__/
+$@
+
+@
